@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Hamza Israr 👋
 
-<!--
-**hamzaisrar016/hamzaisrar016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Professional Summary
+I am a Junior Data Analyst and final-year Computer Science student passionate about data-driven decision-making and building automated reporting pipelines.
 
-Here are some ideas to get you started:
+- 🎓 **Education:** BS Computer Science (7th Semester) at Abasyn University.
+- 💼 **Internship:** Data Science & Training Program Intern at Arch Technologies.
+- 🔭 **Current Project:** Developing a Cloudburst Prediction Analysis system using ML & AI.
+- 🌱 **Learning:** Advanced Python (Pandas/NumPy) and Power BI for business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Technical Skills
+- **Data Analytics:** SQL, Python, Power BI, Excel.
+- **Specialized Projects:** Petrol Pump Management Dashboard (managing 2 locations).
+- **Hardware/Networking:** Cisco Packet Tracer,.
+- **E-commerce:** Shopify and Daraz platform management.
+
+---
+
+### 📊 Major Projects
+- **Fuel Station Management System:** Monitoring daily sales, operational costs, and salaries for multiple fuel stations.
+- **Cloudburst Prediction (FYP):** Utilizing meteorological data from Pakistan for disaster prevention using ML.
+
+---
+
+### 📫 Let's Connect
+- **LinkedIn:** [Insert your LinkedIn link here]
